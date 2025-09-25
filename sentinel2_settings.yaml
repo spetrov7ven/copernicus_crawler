@@ -10,10 +10,10 @@
 # limit: Maximum number of products to return.
 # cloud_cover: [min, max] percent filter for the 'cloudCover' attribute.
 # threads: Number of concurrent downloads.
-login:        "fgds861@outlook.com"
-password:     "aB3@xyZ9pqr$1"
-footprint:    "/home/nr/Downloads/berlin.geojson"
-output_dir:   "/media/nr/disk1/projects/git_lib/sentinel_data"
+login:        "XXX@outlook.com"
+password:     "XXX"
+footprint:    "/path/to/country.geojson"
+output_dir:   "//path/to/dir"
 start_time:   "2025-01-01"
 end_time:     "2025-09-25"
 prod_type:    "L2A"
