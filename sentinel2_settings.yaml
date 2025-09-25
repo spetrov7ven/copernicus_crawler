@@ -1,0 +1,22 @@
+## Sentinel download settings
+# login: Copernicus Data Space username (email). Used to authenticate.
+# password: Copernicus Data Space password. Used to obtain an access token.
+# footprint: AOI as path to a vector file (e.g., .geojson) or WKT string.
+#            Must be EPSG:4326 and a Polygon (MULTIPOLYGON not supported).
+# output_dir: Directory to store downloaded product .zip files.
+# start_time: Query window start date in "YYYY-MM-DD".
+# end_time: Query window end date in "YYYY-MM-DD".
+# prod_type: Product type filter (Sentinel-2: L1C or L2A).
+# limit: Maximum number of products to return.
+# cloud_cover: [min, max] percent filter for the 'cloudCover' attribute.
+# threads: Number of concurrent downloads.
+login:        "fgds861@outlook.com"
+password:     "aB3@xyZ9pqr$1"
+footprint:    "/home/nr/Downloads/berlin.geojson"
+output_dir:   "/media/nr/disk1/projects/git_lib/sentinel_data"
+start_time:   "2025-01-01"
+end_time:     "2025-09-25"
+prod_type:    "L2A"
+limit:        450
+cloud_cover:  [0, 5]
+threads:      2
